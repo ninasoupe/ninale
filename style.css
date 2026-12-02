@@ -322,7 +322,23 @@ header.site nav {
   text-align: center;
 }
 
-/* ---------- Images trop larges sur pages projets (Desktop) ---------- */
+/* ---------- Lignes d'images et images larges sur pages projets (Desktop) ---------- */
+
+/* Deux images côte à côte sur desktop */
+.project-images .image-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 0.5cm;
+  width: 100%;
+}
+
+.project-images .image-row img {
+  height: 11cm;
+  width: auto;
+  max-width: calc(50% - 0.25cm);
+  object-fit: contain;
+}
 
 /* Image trop large : s'adapte en largeur au lieu d'être limitée par la hauteur de 11cm */
 .project-images img.img-wide {
@@ -374,6 +390,12 @@ header.site nav {
     order: 2 !important;
   }
 
+  .project-images .image-row {
+    flex-direction: column;
+    gap: 0.5cm;
+  }
+
+  .project-images .image-row img,
   .project-images img.img-wide,
   .project-images .image-row img.img-wide {
     height: auto !important;
@@ -444,26 +466,3 @@ header.site nav {
   .masonry {
     column-count: 1 !important;
   }
-
-  .contact-grid-3col {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    gap: 2cm !important;
-  }
-
-  /* Correction spécifique pour l'image de la page Contact sur mobile */
-  .business-card-img {
-    width: 100% !important;
-    display: flex !important;
-    justify-content: center !important;
-  }
-
-  .business-card-img img {
-    width: auto !important;
-    max-width: 100% !important;
-    height: auto !important;
-    object-fit: contain !important;
-    margin: 0 auto !important;
-  }
-}
