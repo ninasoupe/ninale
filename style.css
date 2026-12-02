@@ -324,11 +324,17 @@ header.site nav {
 
 /* ---------- Lignes d'images et images larges sur pages projets (Desktop) ---------- */
 
+.project-images > img,
+.project-images > .image-row {
+  flex-shrink: 0;
+}
+
 /* Deux images côte à côte sur desktop */
 .project-images .image-row {
   display: flex;
   flex-direction: row;
   justify-content: flex-end;
+  align-items: flex-start;
   gap: 0.5cm;
   width: 100%;
 }
@@ -338,13 +344,17 @@ header.site nav {
   width: auto;
   max-width: calc(50% - 0.25cm);
   object-fit: contain;
+  margin: 0;
+  flex-shrink: 0;
 }
 
-/* Image trop large : s'adapte en largeur au lieu d'être limitée par la hauteur de 11cm */
+/* Image trop large : s'adapte en largeur tout en gardant le gap de 0.5cm */
 .project-images img.img-wide {
   height: auto;
   width: 100%;
   max-width: 100%;
+  margin: 0;
+  flex-shrink: 0;
 }
 
 /* Dans une ligne de deux images (.image-row) : chaque image prend la moitié de la largeur */
@@ -352,6 +362,8 @@ header.site nav {
   height: auto;
   width: calc(50% - 0.25cm);
   max-width: calc(50% - 0.25cm);
+  margin: 0;
+  flex-shrink: 0;
 }
 
 /* ==========================================================================
@@ -466,3 +478,4 @@ header.site nav {
   .masonry {
     column-count: 1 !important;
   }
+}
