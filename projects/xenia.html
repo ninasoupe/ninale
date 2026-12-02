@@ -108,22 +108,6 @@
       display: block;
     }
 
-    /* Deux images côte à côte sur desktop */
-    .project-images .image-row {
-      display: flex;
-      flex-direction: row;
-      justify-content: flex-end;
-      gap: 0.5cm;
-      width: 100%;
-    }
-
-    .project-images .image-row img {
-      height: 11cm;
-      width: auto;
-      max-width: calc(50% - 0.25cm);
-      object-fit: contain;
-    }
-
     /* Responsive : adaptation pour tablette et mobile */
     @media (max-width: 900px) {
       .project-info {
@@ -154,14 +138,7 @@
         width: 100%;
       }
 
-      .project-images .image-row {
-        flex-direction: column;
-        gap: 0.5cm;
-      }
-
-      .project-images img,
-      .project-images .image-row img {
-        max-width: 100%;
+      .project-images img {
         height: auto;
         width: 100%;
       }
@@ -219,25 +196,25 @@
       <img src="img/xenia/xenia-axo-1.jpg" alt="Xenia — axo">
 
       <div class="image-row">
-        <img src="img/xenia/xenia-geo-1.jpg" alt="Xenia — geo 1">
-        <img src="img/xenia/xenia-geo-2.jpg" alt="Xenia — geo 2">
+        <img src="img/xenia/xenia-geo-1.jpg" alt="Xenia — geo 1" class="img-wide">
+        <img src="img/xenia/xenia-geo-2.jpg" alt="Xenia — geo 2" class="img-wide">
       </div>
       
-      <img src="img/xenia/xenia-situ-50000.jpg" alt="Xenia — plan 50000">
+      <img src="img/xenia/xenia-situ-50000.jpg" alt="Xenia — plan 50000" class="img-wide">
 
       <div class="image-row">
-        <img src="img/xenia/xenia-zoom-3.jpg" alt="Xenia — zoom 3">
-        <img src="img/xenia/xenia-zoom-2.jpg" alt="Xenia — zoom 2">
+        <img src="img/xenia/xenia-zoom-3.jpg" alt="Xenia — zoom 3" class="img-wide">
+        <img src="img/xenia/xenia-zoom-2.jpg" alt="Xenia — zoom 2" class="img-wide">
       </div>
       
-      <img src="img/xenia/xenia-pers-1.jpg" alt="Xenia — coupe pers 1">
-      <img src="img/xenia/xenia-pers-2.jpg" alt="Xenia — coupe pers 2">
+      <img src="img/xenia/xenia-pers-1.jpg" alt="Xenia — coupe pers 1" class="img-wide">
+      <img src="img/xenia/xenia-pers-2.jpg" alt="Xenia — coupe pers 2" class="img-wide">
       <img src="img/xenia/xenia-axo-zoom-1.jpg" alt="Xenia — axo zoom 1">
       <img src="img/xenia/xenia-axo-zoom-2.jpg" alt="Xenia — axo zoom 2">
-      <img src="img/xenia/xenia-coupe-detail-1-20.jpg" alt="Xenia — coupe detail">
-      <img src="img/xenia/xenia-pers-3.jpg" alt="Xenia — coupe pers 3">
-      <img src="img/xenia/xenia-pers-4.jpg" alt="Xenia — coupe pers 4">
-      <img src="img/xenia/xenia-pers-6.jpg" alt="Xenia — coupe pers 6">
+      <img src="img/xenia/xenia-coupe-detail-1-20.jpg" alt="Xenia — coupe detail" class="img-wide">
+      <img src="img/xenia/xenia-pers-3.jpg" alt="Xenia — coupe pers 3" class="img-wide">
+      <img src="img/xenia/xenia-pers-4.jpg" alt="Xenia — coupe pers 4" class="img-wide">
+      <img src="img/xenia/xenia-pers-6.jpg" alt="Xenia — coupe pers 6" class="img-wide">
     </div>
 
   </div>
