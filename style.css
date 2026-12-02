@@ -322,6 +322,22 @@ header.site nav {
   text-align: center;
 }
 
+/* ---------- Images trop larges sur pages projets (Desktop) ---------- */
+
+/* Image trop large : s'adapte en largeur au lieu d'être limitée par la hauteur de 11cm */
+.project-images img.img-wide {
+  height: auto;
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Dans une ligne de deux images (.image-row) : chaque image prend la moitié de la largeur */
+.project-images .image-row img.img-wide {
+  height: auto;
+  width: calc(50% - 0.25cm);
+  max-width: calc(50% - 0.25cm);
+}
+
 /* ==========================================================================
     Responsive Mobile (< 860px) - Sécurisé et Fluide
    ========================================================================== */
@@ -356,6 +372,13 @@ header.site nav {
   .project-media,
   .masonry {
     order: 2 !important;
+  }
+
+  .project-images img.img-wide,
+  .project-images .image-row img.img-wide {
+    height: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
   }
 
   /* Grille 2 colonnes standard robuste et propre */
