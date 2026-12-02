@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Festival des Rives sonores — Nina Lê</title>
-  <link rel="stylesheet" href="../style.css">
+  <title>Xenia hotel — Nina Lê</title>
+  <link rel="stylesheet" href="../style.css?v=903">
   <style>
     /* Layout principal à deux colonnes */
     .project-layout {
@@ -83,12 +83,12 @@
       opacity: 1;
     }
 
-    /* Colonne droite : images alignées à droite, hauteur 11cm, espacement de 0.3cm */
+    /* Colonne droite (Desktop) : images alignées à droite, hauteur 11cm, espacement de 0.8cm */
     .project-images {
       display: flex;
       flex-direction: column;
       align-items: flex-end;
-      gap: 0.3cm;
+      gap: 0.8cm;
     }
 
     .project-images img {
@@ -99,7 +99,7 @@
       display: block;
     }
 
-    /* Responsive : adaptation pour mobile et tablette */
+    /* Responsive : adaptation pour tablette et mobile */
     @media (max-width: 900px) {
       .project-info {
         grid-template-columns: 1fr;
@@ -111,15 +111,22 @@
       }
     }
 
-    @media (max-width: 768px) {
+    @media (max-width: 860px) {
       .project-layout {
-        grid-template-columns: 1fr;
+        display: flex !important;
+        flex-direction: column !important;
         gap: 2rem;
       }
 
+      .project-info {
+        order: 1 !important; /* Texte en premier sur mobile */
+        width: 100%;
+      }
+
       .project-images {
-        order: -1;
+        order: 2 !important; /* Images ensuite sur mobile */
         align-items: stretch;
+        width: 100%;
       }
 
       .project-images img {
@@ -167,8 +174,7 @@
       <!-- Sous-colonne 2 : Texte descriptif -->
       <div class="project-body-col">
         <div class="project-body">
-          <p>Au fond d’une vallée encaissée où serpentent la Muse, les arbres et les roches, le site de la Musette — un ancien entrepôt et fabrique de parpaings en béton — s’approprie au fil des éditions.</p>
-          <p>Pour la troisième édition des Rives Sonores, la scénographie s’y déploie pour inscrire de nouveaux points de repère. Des structures en bois façonnent le lieu, tandis qu’au-dessus de la scène extérieure prend corps une voilure d’ombrage faite de draps de récupération cousus en bandes de vingt mètres. Suspendant son mouvement au vent qui s’engouffre et la fait danser, cette toile textile structure enfin le paysage : le site du festival a trouvé son territoire.</p>
+          <p>En cours...</p>
         </div>
         <!-- Optionnel : Si vous souhaitez réactiver le lien retour -->
         <!-- <a href="../architectures.html" class="back-link">← Retour aux projets</a> -->
@@ -178,16 +184,22 @@
 
     <!-- Colonne Droite : Images empilées -->
     <div class="project-images">
-      <img src="img/musette/img-musette-12.JPG" alt="Festival des Rives sonores - La Musette — Vue 12">
-      <img src="img/musette/img-musette-7.jpg" alt="Festival des Rives sonores - La Musette — Vue 7">
-      <img src="img/musette/img-musette-1.JPG" alt="Festival des Rives sonores - La Musette — Vue principale">
-      <img src="img/musette/img-musette-2.JPG" alt="Festival des Rives sonores - La Musette — Vue 2">
-      <img src="img/musette/img-musette-13.jpg" alt="Festival des Rives sonores - La Musette — Vue 13">
-      <img src="img/musette/img-musette-3.JPG" alt="Festival des Rives sonores - La Musette — Vue 3">
-      <img src="img/musette/img-musette-8.jpg" alt="Festival des Rives sonores - La Musette — Vue 8">
-      <img src="img/musette/img-musette-9.jpg" alt="Festival des Rives sonores - La Musette — Vue 9">
-      <img src="img/musette/img-musette-4.JPG" alt="Festival des Rives sonores - La Musette — Vue 4">
-      <img src="img/musette/img-musette-11.jpg" alt="Festival des Rives sonores - La Musette — Vue 11">
+      <img src="img/xenia/xenia-pers-7.jpg" alt="Xenia — Vue 7">
+      <img src="img/xenia/xenia-axo-1.jpg" alt="Xenia — axo">
+      <img src="img/xenia/xenia-geo-1.jpg" alt="Xenia — geo 1">
+      <img src="img/xenia/xenia-geo-2.jpg" alt="Xenia — geo 2">
+      <img src="img/xenia/xenia-situ-50000.jpg" alt="Xenia — plan 50000">
+      <img src="img/xenia/xenia-zoom-3.jpg" alt="Xenia — zoom 3">
+      <img src="img/xenia/xenia-zoom-2.jpg" alt="Xenia — zoom 2">
+      <img src="img/xenia/xenia-pers-1.jpg" alt="Xenia — coupe pers 1">
+      <img src="img/xenia/xenia-pers-2.jpg" alt="Xenia — coupe pers 2">
+      <img src="img/xenia/xenia-axo-zoom-1.jpg" alt="Xenia — axo zoom 1">
+      <img src="img/xenia/xenia-axo-zoom-2.jpg" alt="Xenia — axo zoom 2">
+      <img src="img/xenia/xenia-coupe-detail-1-20.jpg" alt="Xenia — coupe detail">
+      <img src="img/xenia/xenia-axo-zoom-1.jpg" alt="Xenia — axo zoom 1">
+      <img src="img/xenia/xenia-pers-3.jpg" alt="Xenia — coupe pers 3">
+      <img src="img/xenia/xenia-pers-4.jpg" alt="Xenia — coupe pers 4">
+      <img src="img/xenia/xenia-pers-6.jpg" alt="Xenia — coupe pers 6">
     </div>
 
   </div>
