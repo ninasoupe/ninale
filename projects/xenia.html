@@ -108,6 +108,22 @@
       display: block;
     }
 
+    /* Deux images côte à côte sur desktop */
+    .project-images .image-row {
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-end;
+      gap: 0.5cm;
+      width: 100%;
+    }
+
+    .project-images .image-row img {
+      height: 11cm;
+      width: auto;
+      max-width: calc(50% - 0.25cm);
+      object-fit: contain;
+    }
+
     /* Responsive : adaptation pour tablette et mobile */
     @media (max-width: 900px) {
       .project-info {
@@ -138,7 +154,14 @@
         width: 100%;
       }
 
-      .project-images img {
+      .project-images .image-row {
+        flex-direction: column;
+        gap: 0.5cm;
+      }
+
+      .project-images img,
+      .project-images .image-row img {
+        max-width: 100%;
         height: auto;
         width: 100%;
       }
