@@ -69,6 +69,7 @@ body.has-custom-cursor * {
 
 img { 
   max-width: 100%; 
+  height: auto;
   display: block; 
 }
 
@@ -322,6 +323,20 @@ header.site nav {
   text-align: center;
 }
 
+.business-card-img {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.business-card-img img {
+  max-width: 100%;
+  width: auto;
+  height: auto !important;
+  object-fit: contain;
+  display: block;
+}
+
 /* ---------- Lignes d'images et images larges sur pages projets (Desktop) ---------- */
 
 .project-images {
@@ -484,5 +499,26 @@ header.site nav {
   /* Pages secondaires et contact sur mobile */
   .masonry {
     column-count: 1 !important;
+  }
+
+  .contact-grid-3col {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .col-left,
+  .col-right {
+    display: none !important;
+  }
+
+  .col-center {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .business-card-img img {
+    width: 100% !important;
+    height: auto !important;
   }
 }
